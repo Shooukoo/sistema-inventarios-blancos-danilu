@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\shoxd\\\\sistema-inventarios-blancos-danilu\\\\src\\\\components\" -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "Bash(npm run *)"
+    ]
+  }
+}
